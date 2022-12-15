@@ -33,3 +33,6 @@ Configure a VM network adapter to use NAT Network mode with `VBoxManage modifyvm
 May need to restart VM afterwards.
 
 ### Bridged Adapter
+Physical connections only? Low level wifi features disabled in guest OS. Promiscuous mode makes the network adapter pass all received traffic. Promiscuous mode allows the physical network adapter to have multiple MAC addresses. Most wireless netowrk adapters don't support promiscuous mode, but it's usefule for network testing and security audits.
+
+### Internal Network
