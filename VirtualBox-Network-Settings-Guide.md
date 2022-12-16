@@ -46,4 +46,4 @@ Allows you to share generic network interface. Users select the appropriate driv
 - UDP Tunnel, VMs running on different hosts can communicate transparently by using an existing network infrastructure.
 - VDE Networking, VMs can connect to a virtual distributed switch on Linux or FreeBSD. Standard VirtualBox packages don't include this feature.
 
-[source](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
+Summarized from [nakivo.com virtualbox network settings guide.](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
