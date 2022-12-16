@@ -36,3 +36,14 @@ May need to restart VM afterwards.
 Physical connections only? Low level wifi features disabled in guest OS. Promiscuous mode makes the network adapter pass all received traffic. Promiscuous mode allows the physical network adapter to have multiple MAC addresses. Most wireless netowrk adapters don't support promiscuous mode, but it's usefule for network testing and security audits.
 
 ### Internal Network
+Can be used for modelling real networks as VMs connected to this can communicate with each other, but not the host machine, or any other hosts on the physical or external networks.
+
+### Host-only Adapter
+Used for communicating between a host and guests. VMs can communicate with each other and the host machine, and the host machine can access all the VMs.
+
+### Generic Driver
+Allows you to share generic network interface. Users select the appropriate driver to be distributed with an extension pack or VirtualBox. Has two sub-modes:
+- UDP Tunnel, VMs running on different hosts can communicate transparently by using an existing network infrastructure.
+- VDE Networking, VMs can connect to a virtual distributed switch on Linux or FreeBSD. Standard VirtualBox packages don't include this feature.
+
+[source](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
